@@ -1,0 +1,8 @@
+_Welcome to the HibernateLearn wiki!_
+
+1. @ElementCollection : Declares an Element collection mapping.
+   The data for collection is stored in a separate table.
+2. @CollectionTable : Specifies the name of the table that will hold the collection, 
+   Also provides join column to refer to primary table.
+3. @column : The name of the column to map in the collection table.
+
