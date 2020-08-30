@@ -9,8 +9,8 @@ _Welcome to the HibernateLearn wiki!_
 Similar to @onetoMany except the target object is not an @Entity
 Ex: parent object<Student> @target is collection i.e set<image>
 
-Limitations of ElementCollection
-1. fsf
-1. fsgf
-1. sfsf
+** Limitations of ElementCollection
+1. You can't query, persist or merge the target objects independently of their parent objects.
+1. @ElementCollection does not support a cascade option
+1. Target objects are Always persisted, merged, removed with their parent object
 
