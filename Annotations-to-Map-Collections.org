@@ -6,3 +6,11 @@ _Welcome to the HibernateLearn wiki!_
    Also provides join column to refer to primary table.
 3. @column : The name of the column to map in the collection table.
 
+Similar to @onetoMany except the target object is not an @Entity
+Ex: parent object<Student> @target is collection i.e set<image>
+
+Limitations of ElementCollection
+1. fsf
+1. fsgf
+1. sfsf
+
